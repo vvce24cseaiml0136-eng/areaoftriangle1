@@ -30,7 +30,7 @@ pipeline {
         stage('Docker Build') {
             steps {
                 bat '''
-                    docker build -t sushmitha416/area-of-triangle:latest .
+                    docker build -t sushmitha416/area-of-triangle1:latest .
                     if errorlevel 1 exit /b 1
                 '''
             }
@@ -50,7 +50,7 @@ pipeline {
 
                         if errorlevel 1 exit /b 1
 
-                        docker push sushmitha416/area-of-triangle:latest
+                        docker push sushmitha416/area-of-triangle1:latest
 
                         if errorlevel 1 exit /b 1
 
